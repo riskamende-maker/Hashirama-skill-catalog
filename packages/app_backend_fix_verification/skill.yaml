@@ -2,7 +2,7 @@ name: app_backend_fix_verification
 title: "App Backend Fix Verification"
 description: "Use when fixing or releasing an app backed by a database or API to verify config, auth, data access, built artifacts and release surfaces end to end."
 category: "Coding"
-version: "1.0.1"
+version: "1.1.0"
 author: "Hashirama | $enju"
 include_in_prompt: true
-license: "MIT"
+license: "Hashirama-Skill-1.0"

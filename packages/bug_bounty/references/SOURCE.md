@@ -20,4 +20,8 @@ Adaptation changes:
 
 ## Package license
 
-The custom and adapted material in this package is licensed under the MIT License in `../LICENSE`, to the extent the relevant rights are held by Hashirama | $enju. Upstream material remains subject to the upstream copyright and MIT License identified above; that attribution must be retained and is not replaced by the package license.
+The original and adapted material in this package is licensed under the Lisensi Skill Hashirama | $enju v1.0 (`Hashirama-Skill-1.0`) in `../LICENSE`, to the extent the relevant rights are held by Hashirama | $enju. That custom license permits installation and personal/internal use, including paid work product created with the skill, but prohibits selling, redistributing, re-uploading, mirroring, sublicensing, or distributing the skill or a substantial part of it without written permission from Hashirama | $enju.
+
+Upstream material remains subject to the upstream copyright and MIT License identified above and reproduced in `../THIRD-PARTY-NOTICES.md`; that attribution must be retained and is not replaced or restricted by the package license.
+
+The custom license applies to version 1.1.0 and copies obtained after the license change. Copies of version 1.0.1 already lawfully obtained under the MIT License remain governed by the MIT License for those copies.

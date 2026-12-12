@@ -1,7 +1,7 @@
 {
-  "catalog_version": "1.0.1",
+  "catalog_version": "1.1.0",
   "credit": "Hashirama | $enju",
-  "license": "MIT",
+  "license": "Hashirama-Skill-1.0",
   "skills": [
     {
       "slug": "bug_bounty",
@@ -11,19 +11,19 @@
       "badge": "Teks + referensi",
       "source": "Skill custom Hashirama | $enju",
       "credit": "Hashirama | $enju",
-      "license": "MIT",
-      "version": "1.0.1",
+      "license": "Hashirama-Skill-1.0",
+      "version": "1.1.0",
       "path": "packages/bug_bounty",
       "files": [
         {
           "path": "LICENSE",
-          "size_bytes": 1074,
-          "sha256": "7f786cc3681f106662296f28aa2943142a599acf593f2c635d8912ec30a37b7b"
+          "size_bytes": 5295,
+          "sha256": "0723a9f7967964bb5152dcb9dd19895b5d2800696f6dc92e742a46881064ac90"
         },
         {
           "path": "README.md",
-          "size_bytes": 1855,
-          "sha256": "b6b1fb6c3de7ab1466f8aa061eb5c877e93a2c0cca02d04db5cce5ce6380e119"
+          "size_bytes": 2537,
+          "sha256": "8c857af3b144bd06acea80e8a31d7b496ea4a33fb040e818d068505cfb1bd52a"
         },
         {
           "path": "SKILL.md",
@@ -31,9 +31,14 @@
           "sha256": "186fe16f5b71dde6bd0f5f41f54cbd6df3c4d7e636d7fab4fb650b751d1c43d0"
         },
         {
+          "path": "THIRD-PARTY-NOTICES.md",
+          "size_bytes": 1654,
+          "sha256": "b32ebc0b1d33954fcb0d2aca0f8848b68ce8a3ca182c5405241cdb65300e99bc"
+        },
+        {
           "path": "references/SOURCE.md",
-          "size_bytes": 1883,
-          "sha256": "a9c6e0d30e118b4d2a1a7571b89be84c129d942f75fa8ff6cb6514294e852dc8"
+          "size_bytes": 2514,
+          "sha256": "ec174003b81943c1fc64fbfa641739336de7e0f1a47e76061ce80454ac1451c5"
         },
         {
           "path": "references/checklist.md",
@@ -87,18 +92,19 @@
         },
         {
           "path": "skill.yaml",
-          "size_bytes": 494,
-          "sha256": "46bb79878f996fc449e4dbf32e7123f4a4b00b140cc2de8c5943c4073bcf2dc8"
+          "size_bytes": 510,
+          "sha256": "eef9efeada25ae66c7d4aba9828fdff81a45293c993bf0a9194aae3518ff00ef"
         }
       ],
-      "size_bytes": 56899,
-      "package_sha256": "54fd8f7cf4873207ececa357c3bec1b2aafe894f5a10b1d51d0c17ad08dbf6e8",
+      "size_bytes": 64103,
+      "package_sha256": "27fae75c2fff4a6c2bf348a9c95d79d4c38eabf4dc7860f47a6618b7ab30407d",
       "package_sha256_method": "SHA-256 of sorted lines '<relative-path> <file-sha256>' each followed by a newline",
       "github_path_url": "https://github.com/riskamende-maker/hashirama-skill-catalog/tree/main/packages/bug_bounty",
       "raw_base_url": "https://raw.githubusercontent.com/riskamende-maker/hashirama-skill-catalog/main/packages/bug_bounty",
-      "zip_file": "bug_bounty-v1.0.1.zip",
-      "zip_sha256": "ae08eae2f9b30eaba11d3c13e05bcc19321180bc40105dd5befa70f74a1f55f5",
-      "install_source": "Download the repository archive, extract packages/bug_bounty, verify each file SHA-256 against catalog.json"
+      "zip_file": "bug_bounty-v1.1.0.zip",
+      "zip_sha256": "c151742bacf49860fd029031f91f3144ba275fff79505d30c197c7cb80c0800c",
+      "install_source": "Download the repository archive, extract packages/bug_bounty, verify each file SHA-256 against catalog.json",
+      "license_name": "Lisensi Skill Hashirama | $enju v1.0"
     },
     {
       "slug": "android_apk_builder",
@@ -108,19 +114,19 @@
       "badge": "Teks + referensi",
       "source": "Skill custom Hashirama | $enju",
       "credit": "Hashirama | $enju",
-      "license": "MIT",
-      "version": "1.0.1",
+      "license": "Hashirama-Skill-1.0",
+      "version": "1.1.0",
       "path": "packages/android_apk_builder",
       "files": [
         {
           "path": "LICENSE",
-          "size_bytes": 1074,
-          "sha256": "7f786cc3681f106662296f28aa2943142a599acf593f2c635d8912ec30a37b7b"
+          "size_bytes": 5295,
+          "sha256": "0723a9f7967964bb5152dcb9dd19895b5d2800696f6dc92e742a46881064ac90"
         },
         {
           "path": "README.md",
-          "size_bytes": 1038,
-          "sha256": "f1eb492caa14204029cb358c075cafdefe74dd22d59265e13d9a8b08aeb1f9e7"
+          "size_bytes": 1688,
+          "sha256": "7731940755b6d1a3c47f9bb1a29cf655e054769a10117f9fff4c15badb06cada"
         },
         {
           "path": "SKILL.md",
@@ -134,18 +140,19 @@
         },
         {
           "path": "skill.yaml",
-          "size_bytes": 394,
-          "sha256": "9f22a713a630247f4424e5738299f51a7f04bed76416270deabb5a872f85b852"
+          "size_bytes": 410,
+          "sha256": "165131cb557e61bb8d9764a19f43f14038e319a49310b44c300382049e383d28"
         }
       ],
-      "size_bytes": 6726,
-      "package_sha256": "a11609691ca6f56acafb43f04f5532ff1044dcfe1685d0f85f22fa8d563fa7af",
+      "size_bytes": 11613,
+      "package_sha256": "40eef73b14fb74589f24856d16160692e681ce2b39af7d3d741dd47985c547cd",
       "package_sha256_method": "SHA-256 of sorted lines '<relative-path> <file-sha256>' each followed by a newline",
       "github_path_url": "https://github.com/riskamende-maker/hashirama-skill-catalog/tree/main/packages/android_apk_builder",
       "raw_base_url": "https://raw.githubusercontent.com/riskamende-maker/hashirama-skill-catalog/main/packages/android_apk_builder",
-      "zip_file": "android_apk_builder-v1.0.1.zip",
-      "zip_sha256": "66636ad0716078e12a33dda50b0889a0609385c27b09ce771aced0af2d6abec9",
-      "install_source": "Download the repository archive, extract packages/android_apk_builder, verify each file SHA-256 against catalog.json"
+      "zip_file": "android_apk_builder-v1.1.0.zip",
+      "zip_sha256": "2b21e7369e17755008a0e2cbb7cfbf6d90bda74d97606def9f2cea9d9c8e5ca4",
+      "install_source": "Download the repository archive, extract packages/android_apk_builder, verify each file SHA-256 against catalog.json",
+      "license_name": "Lisensi Skill Hashirama | $enju v1.0"
     },
     {
       "slug": "web_app_builder",
@@ -155,19 +162,19 @@
       "badge": "Teks + referensi",
       "source": "Skill custom Hashirama | $enju",
       "credit": "Hashirama | $enju",
-      "license": "MIT",
-      "version": "1.0.1",
+      "license": "Hashirama-Skill-1.0",
+      "version": "1.1.0",
       "path": "packages/web_app_builder",
       "files": [
         {
           "path": "LICENSE",
-          "size_bytes": 1074,
-          "sha256": "7f786cc3681f106662296f28aa2943142a599acf593f2c635d8912ec30a37b7b"
+          "size_bytes": 5295,
+          "sha256": "0723a9f7967964bb5152dcb9dd19895b5d2800696f6dc92e742a46881064ac90"
         },
         {
           "path": "README.md",
-          "size_bytes": 1032,
-          "sha256": "3921cb030d949f213672c621cb2ceb11ea4f7c811523055ebbcbaff412356f97"
+          "size_bytes": 1682,
+          "sha256": "164f93c313c5a7e94c2086715c5e059ea3d18a949455eb5b7d45cd3153e02687"
         },
         {
           "path": "SKILL.md",
@@ -181,18 +188,19 @@
         },
         {
           "path": "skill.yaml",
-          "size_bytes": 357,
-          "sha256": "616cc9f6c87648a855ec4881a37aaad0aa55a4a3071e26843dea03876cad77d4"
+          "size_bytes": 373,
+          "sha256": "d5e4255a47332628b1538bc4f9ed9d4d6f8a8b4544a52f92792c681d01ce9f97"
         }
       ],
-      "size_bytes": 5809,
-      "package_sha256": "1e81fd74c5a64a6013f9cf4dc3a41aae81b624744e299edad7030ff90ed5ad48",
+      "size_bytes": 10696,
+      "package_sha256": "14b76911d81dcc1c82cc8074503d31aca235edd61959ad93f833bd83fadf1ba9",
       "package_sha256_method": "SHA-256 of sorted lines '<relative-path> <file-sha256>' each followed by a newline",
       "github_path_url": "https://github.com/riskamende-maker/hashirama-skill-catalog/tree/main/packages/web_app_builder",
       "raw_base_url": "https://raw.githubusercontent.com/riskamende-maker/hashirama-skill-catalog/main/packages/web_app_builder",
-      "zip_file": "web_app_builder-v1.0.1.zip",
-      "zip_sha256": "6c555e26861660f80a602788f74aab44e2b7edaeddd6ecb4faea0c92f5c0475c",
-      "install_source": "Download the repository archive, extract packages/web_app_builder, verify each file SHA-256 against catalog.json"
+      "zip_file": "web_app_builder-v1.1.0.zip",
+      "zip_sha256": "8c038cc9e30a0188d36362297004e058d26284de59c80e883f44128bc5a09be0",
+      "install_source": "Download the repository archive, extract packages/web_app_builder, verify each file SHA-256 against catalog.json",
+      "license_name": "Lisensi Skill Hashirama | $enju v1.0"
     },
     {
       "slug": "code_review_debugging",
@@ -202,19 +210,19 @@
       "badge": "Teks saja",
       "source": "Skill custom Hashirama | $enju",
       "credit": "Hashirama | $enju",
-      "license": "MIT",
-      "version": "1.0.1",
+      "license": "Hashirama-Skill-1.0",
+      "version": "1.1.0",
       "path": "packages/code_review_debugging",
       "files": [
         {
           "path": "LICENSE",
-          "size_bytes": 1074,
-          "sha256": "7f786cc3681f106662296f28aa2943142a599acf593f2c635d8912ec30a37b7b"
+          "size_bytes": 5295,
+          "sha256": "0723a9f7967964bb5152dcb9dd19895b5d2800696f6dc92e742a46881064ac90"
         },
         {
           "path": "README.md",
-          "size_bytes": 1033,
-          "sha256": "0da84257914ed3beddf92fd22cc2fed5c5b60ae6348fe78c9f4a62bd1baf1a44"
+          "size_bytes": 1683,
+          "sha256": "e6cab24118a70ef4b515280a6b339601bc1661f7ba9ae9664abf468a9cad20a8"
         },
         {
           "path": "SKILL.md",
@@ -223,18 +231,19 @@
         },
         {
           "path": "skill.yaml",
-          "size_bytes": 371,
-          "sha256": "67130aa5506d7ae3000de07baf243bb3ef9502bd68e3136939d4f8c4097b5860"
+          "size_bytes": 387,
+          "sha256": "1046cc085d2b4a5fb7ab598da53fab47cddcb09905778a75d042eb9e9aca9c84"
         }
       ],
-      "size_bytes": 4964,
-      "package_sha256": "af44a17eb2e4c7ca080cb3c5a13d4eddd52595a38790dea2140f888e1b54c947",
+      "size_bytes": 9851,
+      "package_sha256": "0ac52bd1dcf63bfbf9d0ae42989502bc269eb80b605486f853a5918211656def",
       "package_sha256_method": "SHA-256 of sorted lines '<relative-path> <file-sha256>' each followed by a newline",
       "github_path_url": "https://github.com/riskamende-maker/hashirama-skill-catalog/tree/main/packages/code_review_debugging",
       "raw_base_url": "https://raw.githubusercontent.com/riskamende-maker/hashirama-skill-catalog/main/packages/code_review_debugging",
-      "zip_file": "code_review_debugging-v1.0.1.zip",
-      "zip_sha256": "e1216815e36554a5c00a0e61853fbe904e62be6d6786cc68035329d8f420a64a",
-      "install_source": "Download the repository archive, extract packages/code_review_debugging, verify each file SHA-256 against catalog.json"
+      "zip_file": "code_review_debugging-v1.1.0.zip",
+      "zip_sha256": "298dce2a1f548733632761404c9f70f61e859d0778a0f2290662f67299115222",
+      "install_source": "Download the repository archive, extract packages/code_review_debugging, verify each file SHA-256 against catalog.json",
+      "license_name": "Lisensi Skill Hashirama | $enju v1.0"
     },
     {
       "slug": "app_backend_fix_verification",
@@ -244,19 +253,19 @@
       "badge": "Teks saja",
       "source": "Skill custom Hashirama | $enju",
       "credit": "Hashirama | $enju",
-      "license": "MIT",
-      "version": "1.0.1",
+      "license": "Hashirama-Skill-1.0",
+      "version": "1.1.0",
       "path": "packages/app_backend_fix_verification",
       "files": [
         {
           "path": "LICENSE",
-          "size_bytes": 1074,
-          "sha256": "7f786cc3681f106662296f28aa2943142a599acf593f2c635d8912ec30a37b7b"
+          "size_bytes": 5295,
+          "sha256": "0723a9f7967964bb5152dcb9dd19895b5d2800696f6dc92e742a46881064ac90"
         },
         {
           "path": "README.md",
-          "size_bytes": 1008,
-          "sha256": "a47308ff42404263a5baf28451c7a3fd6853b0492fd32100a14e59d99d3a71a8"
+          "size_bytes": 1658,
+          "sha256": "f4e479d9c6ddc9b3134ec4afb24c80f2e11e58aadb4eed6bff9eb1c9a7c8e85c"
         },
         {
           "path": "SKILL.md",
@@ -265,18 +274,19 @@
         },
         {
           "path": "skill.yaml",
-          "size_bytes": 341,
-          "sha256": "9ac4a57caf5cd6ee6c4ffe022bd47d81dc8eb1db807ef41f54395e47ae7ca39d"
+          "size_bytes": 357,
+          "sha256": "e921c9b866310b2c3195076a89dc93cd2913c92ad12bf4e60aa8161271bb769d"
         }
       ],
-      "size_bytes": 6216,
-      "package_sha256": "1d17dc4fde70662ac451e9d1568136fb6609200a86da16229c334b5633e11184",
+      "size_bytes": 11103,
+      "package_sha256": "205831e6502cfe8bd7b852baded566236818d9a5bb71633931111bbe10ae63b9",
       "package_sha256_method": "SHA-256 of sorted lines '<relative-path> <file-sha256>' each followed by a newline",
       "github_path_url": "https://github.com/riskamende-maker/hashirama-skill-catalog/tree/main/packages/app_backend_fix_verification",
       "raw_base_url": "https://raw.githubusercontent.com/riskamende-maker/hashirama-skill-catalog/main/packages/app_backend_fix_verification",
-      "zip_file": "app_backend_fix_verification-v1.0.1.zip",
-      "zip_sha256": "ca3fed8b3ae74551799443eac2c286bee0a9dc0af1182678055752bde82bc532",
-      "install_source": "Download the repository archive, extract packages/app_backend_fix_verification, verify each file SHA-256 against catalog.json"
+      "zip_file": "app_backend_fix_verification-v1.1.0.zip",
+      "zip_sha256": "0ecd2200e26d4ad39334114c335a53f283d04fd2087b0064045c047bfad28fe4",
+      "install_source": "Download the repository archive, extract packages/app_backend_fix_verification, verify each file SHA-256 against catalog.json",
+      "license_name": "Lisensi Skill Hashirama | $enju v1.0"
     },
     {
       "slug": "android_emulator_app_preflight",
@@ -286,19 +296,19 @@
       "badge": "Teks saja",
       "source": "Skill custom Hashirama | $enju",
       "credit": "Hashirama | $enju",
-      "license": "MIT",
-      "version": "1.0.1",
+      "license": "Hashirama-Skill-1.0",
+      "version": "1.1.0",
       "path": "packages/android_emulator_app_preflight",
       "files": [
         {
           "path": "LICENSE",
-          "size_bytes": 1074,
-          "sha256": "7f786cc3681f106662296f28aa2943142a599acf593f2c635d8912ec30a37b7b"
+          "size_bytes": 5295,
+          "sha256": "0723a9f7967964bb5152dcb9dd19895b5d2800696f6dc92e742a46881064ac90"
         },
         {
           "path": "README.md",
-          "size_bytes": 1042,
-          "sha256": "ba8acce09b68d7e8edc13332c5b52203e3bf724402e3ca97ac5e0a2ae66ae018"
+          "size_bytes": 1692,
+          "sha256": "eef59a3a0cb81d996a77a65f160ff802f872fbbce3cf77f79ce0cb322f66e921"
         },
         {
           "path": "SKILL.md",
@@ -307,20 +317,22 @@
         },
         {
           "path": "skill.yaml",
-          "size_bytes": 406,
-          "sha256": "47356add83badd2668a7da0e48fa637f56691a5d475f3f5a2fb061e4d88e6157"
+          "size_bytes": 422,
+          "sha256": "2072bc81a903a8b563e6c26e2c69913beffd600507ad4b8dd96368df687f4a9e"
         }
       ],
-      "size_bytes": 6802,
-      "package_sha256": "4a2c2f0a192cdff1e0cfbbbbdacc293ab14534c455212e86632c3c4725b70a58",
+      "size_bytes": 11689,
+      "package_sha256": "2cdc359efbd419d820107cb6d19be79cf54ed0a036a8259e3cc6259805862d9e",
       "package_sha256_method": "SHA-256 of sorted lines '<relative-path> <file-sha256>' each followed by a newline",
       "github_path_url": "https://github.com/riskamende-maker/hashirama-skill-catalog/tree/main/packages/android_emulator_app_preflight",
       "raw_base_url": "https://raw.githubusercontent.com/riskamende-maker/hashirama-skill-catalog/main/packages/android_emulator_app_preflight",
-      "zip_file": "android_emulator_app_preflight-v1.0.1.zip",
-      "zip_sha256": "1da8b3eca4f8b644cc65b2a38388fb6e2c001eaa4c3089e74781d1641e71e4fe",
-      "install_source": "Download the repository archive, extract packages/android_emulator_app_preflight, verify each file SHA-256 against catalog.json"
+      "zip_file": "android_emulator_app_preflight-v1.1.0.zip",
+      "zip_sha256": "be6e1a8f4a111498f9845df44228ea68a46a08adf6ae918beb0bfa5c2ec26ee1",
+      "install_source": "Download the repository archive, extract packages/android_emulator_app_preflight, verify each file SHA-256 against catalog.json",
+      "license_name": "Lisensi Skill Hashirama | $enju v1.0"
     }
   ],
   "repository": "https://github.com/riskamende-maker/hashirama-skill-catalog",
-  "archive_url": "https://github.com/riskamende-maker/hashirama-skill-catalog/archive/refs/heads/main.zip"
+  "archive_url": "https://github.com/riskamende-maker/hashirama-skill-catalog/archive/refs/heads/main.zip",
+  "license_name": "Lisensi Skill Hashirama | $enju v1.0"
 }
