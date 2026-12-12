@@ -9,6 +9,7 @@ Panduan memilih program bug bounty resmi, memeriksa scope, menghindari duplikat,
 - `SKILL.md`
 - `skill.yaml`
 - `README.md`
+- `LICENSE`
 - `references/SOURCE.md`
 - `references/checklist.md`
 - `references/code-audit.md`
@@ -33,5 +34,9 @@ Tidak wajib API key untuk memasang skill. Program tertentu dapat membutuhkan aku
 - Bukti seminimal mungkin dan teredaksi; tanpa DoS, phishing, spam, atau tindakan destruktif.
 - Laporan tidak boleh disubmit sebelum user meninjau dan menyetujui laporan persisnya.
 - Atribusi sumber pihak ketiga dipertahankan di `references/SOURCE.md`.
+
+## Lisensi
+
+Paket ini dilisensikan di bawah **MIT License**; lihat `LICENSE`. Lisensi tersebut berlaku untuk materi custom dan adaptasi dalam paket ini sejauh haknya dimiliki oleh Hashirama | $enju. Materi upstream yang diadaptasi tetap tunduk pada copyright dan lisensi MIT upstream yang dicantumkan di `references/SOURCE.md`; atribusi tersebut wajib dipertahankan.
 
 Paket ini adalah panduan kerja untuk agen AI. Paket ini tidak memasang dirinya sendiri, tidak membawa kredensial, dan tidak memberi izin untuk mengubah data live, membelanjakan biaya, atau mengirim trafik pengujian tanpa persetujuan user.

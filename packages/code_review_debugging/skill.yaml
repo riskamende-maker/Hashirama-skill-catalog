@@ -2,6 +2,7 @@ name: code_review_debugging
 title: "Code Review & Debugging"
 description: "Review code, reproduce bugs, read errors and logs, find root causes, apply minimal fixes, and verify regressions. Use when the user asks to debug, review, refactor, or explain why code fails."
 category: "Coding"
-version: "1.0.0"
+version: "1.0.1"
 author: "Hashirama | $enju"
 include_in_prompt: true
+license: "MIT"

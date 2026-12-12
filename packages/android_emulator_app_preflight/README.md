@@ -9,6 +9,7 @@ Panduan memeriksa jalur instalasi, login, arsitektur, biaya, dan batas berhenti 
 - `SKILL.md`
 - `skill.yaml`
 - `README.md`
+- `LICENSE`
 
 ## Kebutuhan
 
@@ -20,5 +21,9 @@ Tidak wajib API key untuk memasang skill. Emulator cloud dan trial aplikasi dapa
 - Jangan memakai APK modifikasi/bajakan saat jalur resmi terhalang.
 - Kredensial tidak masuk command line, log, atau screenshot.
 - Sepakati anggaran waktu/biaya dan batas abort sebelum boot; verifikasi resource berbayar benar-benar berhenti.
+
+## Lisensi
+
+Paket ini dilisensikan di bawah **MIT License**; lihat `LICENSE`.
 
 Paket ini adalah panduan kerja untuk agen AI. Paket ini tidak memasang dirinya sendiri, tidak membawa kredensial, dan tidak memberi izin untuk mengubah data live, membelanjakan biaya, atau mengirim trafik pengujian tanpa persetujuan user.

@@ -17,3 +17,7 @@ Adaptation changes:
 - Removed or bounded instructions involving secret exfiltration, persistence, lateral movement, and escalation beyond minimum proof.
 - Kept impact-first validation, lead discipline, expanded coverage areas, the seven-question gate, pre-submission gates, and platform report guidance.
 - Additional original guidance covers program selection, duplicate-first hypothesis and impact discipline, static code-audit and cloned-code safety, approval budgets, negative-result tracking, and learning-loop practice.
+
+## Package license
+
+The custom and adapted material in this package is licensed under the MIT License in `../LICENSE`, to the extent the relevant rights are held by Hashirama | $enju. Upstream material remains subject to the upstream copyright and MIT License identified above; that attribution must be retained and is not replaced by the package license.

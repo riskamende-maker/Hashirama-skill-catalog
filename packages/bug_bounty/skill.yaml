@@ -2,6 +2,7 @@ name: bug_bounty
 title: "Bug Bounty"
 description: "Select and run authorized bug bounty work with expected-value program scoring, duplicate-first hypothesis discipline, static code audit, impact validation, approval budgets, and report writing. Use when the user asks about bug bounty, choosing a program, hunting vulnerabilities, auditing in-scope source, or drafting a security report."
 category: "Keamanan"
-version: "1.0.0"
+version: "1.0.1"
 author: "Hashirama | $enju"
 include_in_prompt: true
+license: "MIT"

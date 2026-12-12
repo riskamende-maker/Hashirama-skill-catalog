@@ -2,7 +2,7 @@
 
 Katalog skill custom untuk Muse, dibuat oleh **Hashirama | $enju**.
 
-Repositori publik ini berisi 6 paket skill bersih versi 1.0.0:
+Repositori publik ini berisi 6 paket skill bersih versi 1.0.1:
 
 | Skill | Kategori | Folder |
 |---|---|---|
@@ -21,11 +21,15 @@ Minta Muse akun tujuan mengunduh arsip repositori ini:
 
 Lalu ekstrak folder `packages/<slug>` yang dipilih, periksa isi `SKILL.md` dan referensinya, verifikasi SHA-256 setiap file terhadap `catalog.json`, pertahankan kredit **Hashirama | $enju**, jangan menjalankan script apa pun tanpa penjelasan dan persetujuan user, lalu pasang ke `~/workspace/custom-skills/<slug>/` dan verifikasi skill dapat ditemukan.
 
-Checksum ZIP paket lokal v1.0.0 ada di `ZIP-SHA256SUMS.txt`; checksum file sumber ada di `SHA256SUMS.txt` dan `catalog.json`.
+Checksum ZIP paket lokal v1.0.1 ada di `ZIP-SHA256SUMS.txt`; checksum file sumber ada di `SHA256SUMS.txt` dan `catalog.json`.
 
 ## Keamanan & privasi
 
-Paket di repo ini sudah dibersihkan: tidak berisi data pribadi pembuat, riwayat chat, data proyek, password, token, API key, atau secret. Skill Bug Bounty menyertakan atribusi lisensi MIT pihak ketiga di `packages/bug_bounty/references/SOURCE.md`.
+Paket di repo ini sudah dibersihkan: tidak berisi data pribadi pembuat, riwayat chat, data proyek, password, token, API key, atau secret. Skill Bug Bounty menyertakan atribusi lisensi MIT pihak ketiga dan penjelasan cakupan lisensi paket di `packages/bug_bounty/references/SOURCE.md`.
+
+## Lisensi
+
+Enam skill custom dalam repositori ini dilisensikan di bawah **MIT License**; lihat `LICENSE` di root dan `LICENSE` di setiap folder paket. Untuk Bug Bounty, materi upstream yang diadaptasi tetap tunduk pada copyright dan lisensi MIT upstream yang dicantumkan di `packages/bug_bounty/references/SOURCE.md`.
 
 ## Kredit
 
