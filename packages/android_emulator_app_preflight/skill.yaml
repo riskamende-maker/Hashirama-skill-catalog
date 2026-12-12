@@ -1,0 +1,7 @@
+name: android_emulator_app_preflight
+title: "Android Emulator App Preflight"
+description: "Verify the install path, login route, cost and abort limit before starting a local or cloud Android emulator to install or run an app, so store, download and architecture blockers surface before paid time runs."
+category: "Coding"
+version: "1.0.0"
+author: "Hashirama | $enju"
+include_in_prompt: true

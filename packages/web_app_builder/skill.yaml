@@ -1,0 +1,7 @@
+name: web_app_builder
+title: "Web App Builder"
+description: "Build responsive web applications with frontend, backend APIs, databases, authentication, authorization, testing, and deployment. Use when the user asks to create or fix a website or web app."
+category: "Coding"
+version: "1.0.0"
+author: "Hashirama | $enju"
+include_in_prompt: true
