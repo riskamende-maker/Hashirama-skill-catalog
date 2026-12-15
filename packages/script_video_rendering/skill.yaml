@@ -1,0 +1,8 @@
+name: script_video_rendering
+title: "Script to Video"
+description: "Buat video MP4 jadi dari script, skenario, atau suasana. Tanya dulu tujuan/platform, tema/script, durasi, pilihan voice-over (tanpa, Muse langsung, atau ElevenLabs), dan narasi tulisan/caption beserta posisinya; jangan mematenkan ukuran, tema, atau pilihan dari video sebelumnya. Use when the user asks to generate, train, practice, or render a video from a script."
+category: "Video"
+version: "1.0.0"
+author: "Hashirama | $enju"
+license: "Hashirama-Skill-1.0"
+include_in_prompt: true

@@ -1,0 +1,119 @@
+Lisensi Skill Hashirama | $enju v1.0
+
+Copyright (c) 2026 Hashirama | $enju
+
+Lisensi ini adalah lisensi custom. Lisensi ini bukan MIT License dan tidak
+memberikan hak distribusi seluas MIT License.
+
+1. Definisi
+
+"Skill" berarti paket skill ini, termasuk SKILL.md, skill.yaml, README,
+referensi, template, checklist, dan materi lain dalam paket, beserta bagian
+substansial dari materi tersebut.
+
+"Materi Hashirama" berarti materi original dan adaptasi dalam Skill sejauh hak
+cipta atau hak terkaitnya dimiliki oleh Hashirama | $enju.
+
+"Materi Pihak Ketiga" berarti materi yang copyright atau lisensinya dimiliki
+pihak lain dan dicantumkan secara terpisah dalam paket, misalnya dalam
+THIRD-PARTY-NOTICES.md atau references/SOURCE.md.
+
+2. Izin penggunaan
+
+Selama Anda mematuhi lisensi ini, Hashirama | $enju memberi Anda izin
+non-eksklusif dan tidak dapat dialihkan untuk:
+
+a. mengunduh Skill dari sumber resmi yang disediakan Hashirama | $enju;
+b. menginstall dan memakai Skill untuk penggunaan sendiri atau internal;
+c. menyalin Skill sebatas yang diperlukan untuk instalasi dan backup pribadi
+   atau internal;
+d. memodifikasi Skill hanya untuk penggunaan sendiri atau internal; dan
+e. memakai, menerbitkan, dan memperoleh penghasilan dari hasil kerja yang Anda
+   buat dengan bantuan Skill, termasuk hasil kerja untuk proyek atau pekerjaan
+   berbayar, selama hasil kerja tersebut tidak menjual, membagikan, atau
+   memuat Skill maupun bagian substansialnya.
+
+Izin ini tidak memindahkan kepemilikan Skill atau Materi Hashirama kepada Anda.
+Semua hak yang tidak secara tegas diberikan dalam lisensi ini tetap dimiliki
+Hashirama | $enju.
+
+3. Larangan menjual dan membagikan ulang
+
+Tanpa izin tertulis sebelumnya dari Hashirama | $enju, Anda dilarang:
+
+a. menjual, menyewakan, meminjamkan untuk tujuan komersial, atau memberi
+   lisensi ulang/sublicense atas Skill;
+b. membagikan ulang, mengunggah ulang, melakukan mirror, meneruskan paket,
+   atau menyediakan Skill untuk diunduh pihak lain;
+c. memaketkan ulang Skill untuk distribusi;
+d. memasukkan Skill atau bagian substansialnya ke produk, katalog, layanan,
+   repositori, marketplace, atau paket lain; dan
+e. mendistribusikan versi modifikasi, turunan, terjemahan, atau adaptasi Skill.
+
+Larangan ini berlaku walaupun Skill diberikan secara gratis. Izin tertulis
+harus menyebut Skill dan bentuk penggunaan yang diizinkan; izin untuk satu
+penggunaan tidak otomatis berlaku untuk penggunaan lain.
+
+4. Kredit dan identitas
+
+Anda wajib mempertahankan kredit Hashirama | $enju, pemberitahuan copyright,
+dan teks lisensi ini apa adanya dalam salinan instalasi dan backup yang Anda
+simpan. Anda dilarang menghapus atau mengubah kredit, copyright, atau teks
+lisensi tersebut.
+
+Anda juga dilarang mengaku sebagai pembuat asli Skill, memakai nama atau kredit
+Hashirama | $enju untuk menyatakan dukungan/endorsement, atau menyajikan
+salinan/modifikasi Anda sebagai katalog atau rilis resmi Hashirama | $enju.
+
+5. Modifikasi
+
+Modifikasi hanya boleh dibuat dan dipakai sendiri atau secara internal.
+Modifikasi tetap tunduk pada lisensi ini dan tidak boleh dijual, dibagikan,
+diunggah, atau didistribusikan dalam bentuk apa pun tanpa izin tertulis
+Hashirama | $enju.
+
+6. Materi Pihak Ketiga
+
+Lisensi ini hanya membatasi Materi Hashirama. Lisensi ini tidak mengubah,
+mencabut, atau membatasi hak yang diberikan oleh lisensi Materi Pihak Ketiga.
+Materi Pihak Ketiga tetap tunduk pada copyright dan lisensinya masing-masing,
+yang dicantumkan secara terpisah dalam paket. Pemberitahuan copyright dan
+lisensi pihak ketiga tersebut wajib dipertahankan sesuai syaratnya.
+
+Apabila suatu bagian paket merupakan Materi Pihak Ketiga, ketentuan lisensi
+pihak ketiga berlaku untuk bagian tersebut. Ketentuan lisensi ini tetap
+berlaku untuk Materi Hashirama dan paket secara keseluruhan sejauh haknya
+dimiliki Hashirama | $enju.
+
+7. Versi sebelumnya
+
+Lisensi ini berlaku untuk katalog/paket versi 1.1.0 dan versi berikutnya yang
+secara tegas menyatakan memakai Lisensi Skill Hashirama | $enju v1.0, serta
+salinan yang diperoleh setelah perubahan lisensi ini.
+
+Perubahan ini tidak mencabut hak yang sudah diperoleh secara sah atas salinan
+versi 1.0.1 atau versi sebelumnya yang diterbitkan dengan MIT License. Hak atas
+salinan lama tersebut tetap mengikuti lisensi yang berlaku ketika salinan itu
+diperoleh.
+
+8. Tanpa garansi dan dukungan
+
+SKILL DISEDIAKAN "SEBAGAIMANA ADANYA", TANPA GARANSI APA PUN, BAIK TERSURAT
+MAUPUN TERSIRAT, TERMASUK GARANSI KELAYAKAN, KESESUAIAN UNTUK TUJUAN TERTENTU,
+DAN TIDAK MELANGGAR HAK PIHAK LAIN. HASHIRAMA | $ENJU TIDAK WAJIB MEMBERIKAN
+DUKUNGAN, PEMBARUAN, ATAU PERBAIKAN.
+
+SEJAUH DIIZINKAN HUKUM YANG BERLAKU, HASHIRAMA | $ENJU TIDAK BERTANGGUNG JAWAB
+ATAS KLAIM, KERUGIAN, ATAU KEWAJIBAN LAIN YANG TIMBUL DARI PENGGUNAAN SKILL.
+PENGGUNAAN SKILL SEPENUHNYA ATAS RISIKO ANDA SENDIRI.
+
+9. Pengakhiran izin
+
+Apabila Anda melanggar lisensi ini, izin Anda untuk memakai salinan Skill yang
+tunduk pada lisensi ini berakhir secara otomatis. Setelah pengakhiran, Anda
+harus berhenti memakai dan menghapus salinan tersebut, kecuali bagian yang
+merupakan Materi Pihak Ketiga dan yang penggunaannya diizinkan oleh lisensi
+pihak ketiga yang berlaku.
+
+Pengakhiran izin tidak menghapus kewajiban atau tanggung jawab yang timbul
+sebelum pengakhiran.
